@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.adilparwez.me.ico",
     "slug": "portfolio",
     "status": "down",
-    "uptime": "47.21%",
+    "uptime": "47.18%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 461,
+      "2026-12-15": 1205,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -388,15 +388,15 @@
     "url": "https://www.delius.in",
     "icon": "https://icons.duckduckgo.com/ip3/www.delius.in.ico",
     "slug": "delius-internship",
-    "status": "up",
+    "status": "down",
     "uptime": "99.58%",
-    "uptimeDay": "98.46%",
-    "uptimeWeek": "99.61%",
-    "uptimeMonth": "99.75%",
+    "uptimeDay": "98.90%",
+    "uptimeWeek": "99.67%",
+    "uptimeMonth": "99.76%",
     "uptimeYear": "99.05%",
     "time": 917,
-    "timeDay": 660,
-    "timeWeek": 719,
+    "timeDay": 684,
+    "timeWeek": 709,
     "timeMonth": 860,
     "timeYear": 914,
     "dailyMinutesDown": {
@@ -440,7 +440,7 @@
       "2026-12-05": 21,
       "2026-12-09": 16,
       "2026-12-11": 1,
-      "2026-12-15": 23
+      "2026-12-15": 16
     }
   },
   {
