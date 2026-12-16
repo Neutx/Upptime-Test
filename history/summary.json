@@ -16,7 +16,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 1069,
+      "2026-12-16": 1070,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -388,16 +388,16 @@
     "url": "https://www.delius.in",
     "icon": "https://icons.duckduckgo.com/ip3/www.delius.in.ico",
     "slug": "delius-internship",
-    "status": "down",
+    "status": "up",
     "uptime": "99.59%",
-    "uptimeDay": "98.56%",
-    "uptimeWeek": "99.63%",
-    "uptimeMonth": "99.72%",
+    "uptimeDay": "98.50%",
+    "uptimeWeek": "99.62%",
+    "uptimeMonth": "99.71%",
     "uptimeYear": "99.06%",
     "time": 916,
-    "timeDay": 638,
-    "timeWeek": 701,
-    "timeMonth": 853,
+    "timeDay": 667,
+    "timeWeek": 705,
+    "timeMonth": 852,
     "timeYear": 913,
     "dailyMinutesDown": {
       "2026-07-17": 120,
@@ -441,7 +441,7 @@
       "2026-12-09": 16,
       "2026-12-11": 1,
       "2026-12-15": 16,
-      "2026-12-16": 20
+      "2026-12-16": 21
     }
   },
   {
