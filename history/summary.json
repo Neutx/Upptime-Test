@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.adilparwez.me.ico",
     "slug": "portfolio",
     "status": "down",
-    "uptime": "46.62%",
+    "uptime": "46.61%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-25": 1135,
+      "2026-12-26": 26,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -379,8 +380,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -390,17 +390,17 @@
     "slug": "delius-internship",
     "status": "up",
     "uptime": "99.59%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "99.66%",
-    "uptimeYear": "99.06%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.78%",
+    "uptimeMonth": "99.67%",
+    "uptimeYear": "99.05%",
     "time": 909,
-    "timeDay": 704,
-    "timeWeek": 697,
-    "timeMonth": 785,
+    "timeDay": 724,
+    "timeWeek": 705,
+    "timeMonth": 781,
     "timeYear": 907,
     "dailyMinutesDown": {
-      "2026-07-17": 42,
+      "2026-07-17": 95,
       "2026-07-18": 503,
       "2026-07-19": 385,
       "2026-07-20": 192,
@@ -443,8 +443,7 @@
       "2026-12-15": 16,
       "2026-12-16": 20,
       "2026-12-17": 24,
-      "2026-12-21": 22,
-      "2026-12-25": 1
+      "2026-12-21": 22
     }
   },
   {
@@ -459,9 +458,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
     "time": 371,
-    "timeDay": 355,
-    "timeWeek": 436,
-    "timeMonth": 411,
+    "timeDay": 303,
+    "timeWeek": 414,
+    "timeMonth": 414,
     "timeYear": 376,
     "dailyMinutesDown": {
       "2026-02-10": 16,
@@ -483,9 +482,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 173,
-    "timeDay": 86,
-    "timeWeek": 113,
-    "timeMonth": 130,
+    "timeDay": 51,
+    "timeWeek": 86,
+    "timeMonth": 129,
     "timeYear": 168,
     "dailyMinutesDown": {}
   },
@@ -501,9 +500,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 172,
-    "timeDay": 102,
-    "timeWeek": 110,
-    "timeMonth": 123,
+    "timeDay": 83,
+    "timeWeek": 112,
+    "timeMonth": 124,
     "timeYear": 172,
     "dailyMinutesDown": {}
   },
@@ -519,9 +518,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 178,
-    "timeDay": 160,
-    "timeWeek": 180,
-    "timeMonth": 184,
+    "timeDay": 167,
+    "timeWeek": 186,
+    "timeMonth": 186,
     "timeYear": 180,
     "dailyMinutesDown": {}
   }
